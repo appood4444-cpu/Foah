@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">مراجعة حساب المشتركين</string>
+    <string name="authority_title">هيئة المجتمعات العمرانية</string>
+    <string name="city_title">جهاز مدينة العاشر من رمضان</string>
+    <string name="app_subtitle">مراجعة حساب المشتركين</string>
+    <string name="section_inputs">أولاً: بيانات الإدخال</string>
+    <string name="section_results">ثانياً: النتائج</string>
+    <string name="col_statement">البيان</string>
+    <string name="col_value">القيمة</string>
+    <string name="input_current_reading">القراءة الحالية طبقا للمعاينة</string>
+    <string name="input_previous_reading">القراءة السابقة عند اخر دورة تم سدادها</string>
+    <string name="input_cycles_count">عدد الدورات المستحق سدادها</string>
+    <string name="input_cycle_limit">القيمة الحدّية للدورة</string>
+    <string name="result_consumed_qty">الكمية المستهلكة</string>
+    <string name="result_avg_consumption">متوسط الاستهلاك للدورة</string>
+    <string name="result_accumulation_qty">كمية التراكم</string>
+    <string name="result_adjusted_previous">تعديل السابقة</string>
+    <string name="signature_name">أحمد حسن عنفوش</string>
+    <string name="cd_logo_civilization">شعار مراكز حضارية جديدة</string>
+    <string name="cd_logo_tenth_ramadan">شعار مدينة العاشر من رمضان</string>
+    <string name="cd_logo_water_network">شعار شبكة مياه العاشر من رمضان - إدارة العدادات المراجعة</string>
+</resources>
